@@ -1,0 +1,12 @@
+{
+	"chromium_data_dir": "/media/ubuntu/VST_SD/chromium-video-conference",
+	"delta_log_path": "/media/ubuntu/VST_SD/alert_watch_logs",
+	"enable_fix_alsa": true,
+	
+	"sdcard_config_path": "/media/ubuntu/VST_SD_config",
+	"sdcard_data_path": "/media/ubuntu/VST_SD",
+	
+	"sensor_reset_caution": "0",
+	
+	"_": "_"
+}

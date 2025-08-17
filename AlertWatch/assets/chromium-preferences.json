@@ -1,0 +1,23 @@
+{
+  "media": {
+    "default_audio_capture_device": "sysdefault:CARD=Sensor",
+    "device_id_salt": "74ADB73B05A78C76CDE78729FDC0295C",
+    "engagement": {
+      "schema_version": 4
+    }
+  },
+  "profile": {
+    "created_by_version": "80.0.3987.87",
+    "default_content_setting_values": {
+      "media_stream_camera": 1,
+      "media_stream_mic": 1,
+      "sound": 1
+    },
+    "exit_type": "SessionEnded",
+    "exited_cleanly": true,
+    "managed_user_id": "",
+    "migration_to_logindb_step": 3,
+    "name": "Person 1",
+    "password_manager_onboarding_state": 1
+  }
+}

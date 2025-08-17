@@ -1,0 +1,575 @@
+<?xml version="1.0" ?>
+<mapping>
+	<map>
+		<framework name="inception_5a/relu_5x5" out_port_id="inception_5a/5x5"/>
+		<IR name="inception_5a/relu_5x5" out_port_id="1" id="272"/>
+	</map>
+	<map>
+		<framework name="inception_4b/5x5" out_port_id="inception_4b/5x5"/>
+		<IR name="inception_4b/5x5" out_port_id="2" id="142"/>
+	</map>
+	<map>
+		<framework name="inception_3a/5x5" out_port_id="inception_3a/5x5"/>
+		<IR name="inception_3a/5x5" out_port_id="2" id="45"/>
+	</map>
+	<map>
+		<framework name="inception_4d/5x5_reduce" out_port_id="inception_4d/5x5_reduce"/>
+		<IR name="inception_4d/5x5_reduce" out_port_id="2" id="201"/>
+	</map>
+	<map>
+		<framework name="inception_5a/output" out_port_id="inception_5a/output"/>
+		<IR name="inception_5a/output" out_port_id="4" id="279"/>
+	</map>
+	<map>
+		<framework name="inception_3b/pool_proj" out_port_id="inception_3b/pool_proj"/>
+		<IR name="inception_3b/pool_proj" out_port_id="2" id="83"/>
+	</map>
+	<map>
+		<framework name="inception_4a/3x3_reduce" out_port_id="inception_4a/3x3_reduce"/>
+		<IR name="inception_4a/3x3_reduce" out_port_id="2" id="95"/>
+	</map>
+	<map>
+		<framework name="inception_4d/relu_3x3_reduce" out_port_id="inception_4d/3x3_reduce"/>
+		<IR name="inception_4d/relu_3x3_reduce" out_port_id="1" id="192"/>
+	</map>
+	<map>
+		<framework name="inception_5a/relu_pool_proj" out_port_id="inception_5a/pool_proj"/>
+		<IR name="inception_5a/relu_pool_proj" out_port_id="1" id="278"/>
+	</map>
+	<map>
+		<framework name="inception_3a/5x5_reduce" out_port_id="inception_3a/5x5_reduce"/>
+		<IR name="inception_3a/5x5_reduce" out_port_id="2" id="40"/>
+	</map>
+	<map>
+		<framework name="inception_3b/3x3" out_port_id="inception_3b/3x3"/>
+		<IR name="inception_3b/3x3" out_port_id="2" id="67"/>
+	</map>
+	<map>
+		<framework name="conv1/7x7_s2" out_port_id="conv1/7x7_s2"/>
+		<IR name="conv1/7x7_s2" out_port_id="2" id="4"/>
+	</map>
+	<map>
+		<framework name="conv2/norm2" out_port_id="conv2/norm2"/>
+		<IR name="conv2/norm26512" out_port_id="2" id="20"/>
+	</map>
+	<map>
+		<framework name="inception_4d/relu_5x5_reduce" out_port_id="inception_4d/5x5_reduce"/>
+		<IR name="inception_4d/relu_5x5_reduce" out_port_id="1" id="202"/>
+	</map>
+	<map>
+		<framework name="inception_4e/relu_3x3" out_port_id="inception_4e/3x3"/>
+		<IR name="inception_4e/relu_3x3" out_port_id="1" id="229"/>
+	</map>
+	<map>
+		<framework name="inception_4c/1x1" out_port_id="inception_4c/1x1"/>
+		<IR name="inception_4c/1x1" out_port_id="2" id="154"/>
+	</map>
+	<map>
+		<framework name="inception_3a/pool_proj" out_port_id="inception_3a/pool_proj"/>
+		<IR name="inception_3a/pool_proj" out_port_id="2" id="51"/>
+	</map>
+	<map>
+		<framework name="inception_5a/relu_3x3" out_port_id="inception_5a/3x3"/>
+		<IR name="inception_5a/relu_3x3" out_port_id="1" id="262"/>
+	</map>
+	<map>
+		<framework name="inception_5a/1x1" out_port_id="inception_5a/1x1"/>
+		<IR name="inception_5a/1x1" out_port_id="2" id="251"/>
+	</map>
+	<map>
+		<framework name="inception_4e/3x3" out_port_id="inception_4e/3x3"/>
+		<IR name="inception_4e/3x3" out_port_id="2" id="228"/>
+	</map>
+	<map>
+		<framework name="inception_4b/3x3_reduce" out_port_id="inception_4b/3x3_reduce"/>
+		<IR name="inception_4b/3x3_reduce" out_port_id="2" id="127"/>
+	</map>
+	<map>
+		<framework name="inception_4a/5x5_reduce" out_port_id="inception_4a/5x5_reduce"/>
+		<IR name="inception_4a/5x5_reduce" out_port_id="2" id="105"/>
+	</map>
+	<map>
+		<framework name="conv1/relu_7x7" out_port_id="conv1/7x7_s2"/>
+		<IR name="conv1/relu_7x7" out_port_id="1" id="5"/>
+	</map>
+	<map>
+		<framework name="inception_4b/3x3" out_port_id="inception_4b/3x3"/>
+		<IR name="inception_4b/3x3" out_port_id="2" id="132"/>
+	</map>
+	<map>
+		<framework name="pool2/3x3_s2" out_port_id="pool2/3x3_s2"/>
+		<IR name="pool2/3x3_s2" out_port_id="1" id="21"/>
+	</map>
+	<map>
+		<framework name="inception_3a/relu_pool_proj" out_port_id="inception_3a/pool_proj"/>
+		<IR name="inception_3a/relu_pool_proj" out_port_id="1" id="52"/>
+	</map>
+	<map>
+		<framework name="conv2/3x3_reduce" out_port_id="conv2/3x3_reduce"/>
+		<IR name="conv2/3x3_reduce" out_port_id="2" id="12"/>
+	</map>
+	<map>
+		<framework name="pool3/3x3_s2" out_port_id="pool3/3x3_s2"/>
+		<IR name="pool3/3x3_s2" out_port_id="1" id="86"/>
+	</map>
+	<map>
+		<framework name="inception_4c/relu_pool_proj" out_port_id="inception_4c/pool_proj"/>
+		<IR name="inception_4c/relu_pool_proj" out_port_id="1" id="181"/>
+	</map>
+	<map>
+		<framework name="inception_4e/pool_proj" out_port_id="inception_4e/pool_proj"/>
+		<IR name="inception_4e/pool_proj" out_port_id="2" id="244"/>
+	</map>
+	<map>
+		<framework name="inception_5b/relu_3x3" out_port_id="inception_5b/3x3"/>
+		<IR name="inception_5b/relu_3x3" out_port_id="1" id="294"/>
+	</map>
+	<map>
+		<framework name="inception_4d/pool" out_port_id="inception_4d/pool"/>
+		<IR name="inception_4d/pool" out_port_id="1" id="208"/>
+	</map>
+	<map>
+		<framework name="inception_4b/1x1" out_port_id="inception_4b/1x1"/>
+		<IR name="inception_4b/1x1" out_port_id="2" id="122"/>
+	</map>
+	<map>
+		<framework name="inception_5a/5x5" out_port_id="inception_5a/5x5"/>
+		<IR name="inception_5a/5x5" out_port_id="2" id="271"/>
+	</map>
+	<map>
+		<framework name="inception_5a/relu_5x5_reduce" out_port_id="inception_5a/5x5_reduce"/>
+		<IR name="inception_5a/relu_5x5_reduce" out_port_id="1" id="267"/>
+	</map>
+	<map>
+		<framework name="inception_4a/relu_5x5" out_port_id="inception_4a/5x5"/>
+		<IR name="inception_4a/relu_5x5" out_port_id="1" id="111"/>
+	</map>
+	<map>
+		<framework name="inception_5a/pool_proj" out_port_id="inception_5a/pool_proj"/>
+		<IR name="inception_5a/pool_proj" out_port_id="2" id="277"/>
+	</map>
+	<map>
+		<framework name="inception_4b/relu_1x1" out_port_id="inception_4b/1x1"/>
+		<IR name="inception_4b/relu_1x1" out_port_id="1" id="123"/>
+	</map>
+	<map>
+		<framework name="inception_4b/relu_3x3_reduce" out_port_id="inception_4b/3x3_reduce"/>
+		<IR name="inception_4b/relu_3x3_reduce" out_port_id="1" id="128"/>
+	</map>
+	<map>
+		<framework name="inception_5a/pool" out_port_id="inception_5a/pool"/>
+		<IR name="inception_5a/pool" out_port_id="1" id="273"/>
+	</map>
+	<map>
+		<framework name="inception_4e/1x1" out_port_id="inception_4e/1x1"/>
+		<IR name="inception_4e/1x1" out_port_id="2" id="218"/>
+	</map>
+	<map>
+		<framework name="inception_5b/relu_5x5_reduce" out_port_id="inception_5b/5x5_reduce"/>
+		<IR name="inception_5b/relu_5x5_reduce" out_port_id="1" id="299"/>
+	</map>
+	<map>
+		<framework name="inception_3b/relu_pool_proj" out_port_id="inception_3b/pool_proj"/>
+		<IR name="inception_3b/relu_pool_proj" out_port_id="1" id="84"/>
+	</map>
+	<map>
+		<framework name="inception_3b/pool" out_port_id="inception_3b/pool"/>
+		<IR name="inception_3b/pool" out_port_id="1" id="79"/>
+	</map>
+	<map>
+		<framework name="inception_3b/relu_3x3" out_port_id="inception_3b/3x3"/>
+		<IR name="inception_3b/relu_3x3" out_port_id="1" id="68"/>
+	</map>
+	<map>
+		<framework name="inception_4c/5x5_reduce" out_port_id="inception_4c/5x5_reduce"/>
+		<IR name="inception_4c/5x5_reduce" out_port_id="2" id="169"/>
+	</map>
+	<map>
+		<framework name="inception_4c/5x5" out_port_id="inception_4c/5x5"/>
+		<IR name="inception_4c/5x5" out_port_id="2" id="174"/>
+	</map>
+	<map>
+		<framework name="inception_5b/relu_3x3_reduce" out_port_id="inception_5b/3x3_reduce"/>
+		<IR name="inception_5b/relu_3x3_reduce" out_port_id="1" id="289"/>
+	</map>
+	<map>
+		<framework name="inception_3b/relu_5x5_reduce" out_port_id="inception_3b/5x5_reduce"/>
+		<IR name="inception_3b/relu_5x5_reduce" out_port_id="1" id="73"/>
+	</map>
+	<map>
+		<framework name="inception_4d/relu_1x1" out_port_id="inception_4d/1x1"/>
+		<IR name="inception_4d/relu_1x1" out_port_id="1" id="187"/>
+	</map>
+	<map>
+		<framework name="inception_4a/5x5" out_port_id="inception_4a/5x5"/>
+		<IR name="inception_4a/5x5" out_port_id="2" id="110"/>
+	</map>
+	<map>
+		<framework name="inception_5b/5x5" out_port_id="inception_5b/5x5"/>
+		<IR name="inception_5b/5x5" out_port_id="2" id="303"/>
+	</map>
+	<map>
+		<framework name="inception_4b/5x5_reduce" out_port_id="inception_4b/5x5_reduce"/>
+		<IR name="inception_4b/5x5_reduce" out_port_id="2" id="137"/>
+	</map>
+	<map>
+		<framework name="inception_3a/1x1" out_port_id="inception_3a/1x1"/>
+		<IR name="inception_3a/1x1" out_port_id="2" id="25"/>
+	</map>
+	<map>
+		<framework name="inception_4a/pool" out_port_id="inception_4a/pool"/>
+		<IR name="inception_4a/pool" out_port_id="1" id="112"/>
+	</map>
+	<map>
+		<framework name="inception_4c/relu_1x1" out_port_id="inception_4c/1x1"/>
+		<IR name="inception_4c/relu_1x1" out_port_id="1" id="155"/>
+	</map>
+	<map>
+		<framework name="inception_5b/5x5_reduce" out_port_id="inception_5b/5x5_reduce"/>
+		<IR name="inception_5b/5x5_reduce" out_port_id="2" id="298"/>
+	</map>
+	<map>
+		<framework name="inception_4e/relu_5x5" out_port_id="inception_4e/5x5"/>
+		<IR name="inception_4e/relu_5x5" out_port_id="1" id="239"/>
+	</map>
+	<map>
+		<framework name="pool5/drop_7x7_s1" out_port_id="pool5/7x7_s1"/>
+		<IR name="loss3/classifier/flatten_fc_input" out_port_id="2" id="320"/>
+	</map>
+	<map>
+		<framework name="inception_4a/relu_3x3_reduce" out_port_id="inception_4a/3x3_reduce"/>
+		<IR name="inception_4a/relu_3x3_reduce" out_port_id="1" id="96"/>
+	</map>
+	<map>
+		<framework name="inception_4a/pool_proj" out_port_id="inception_4a/pool_proj"/>
+		<IR name="inception_4a/pool_proj" out_port_id="2" id="116"/>
+	</map>
+	<map>
+		<framework name="inception_4b/relu_pool_proj" out_port_id="inception_4b/pool_proj"/>
+		<IR name="inception_4b/relu_pool_proj" out_port_id="1" id="149"/>
+	</map>
+	<map>
+		<framework name="inception_4c/relu_5x5_reduce" out_port_id="inception_4c/5x5_reduce"/>
+		<IR name="inception_4c/relu_5x5_reduce" out_port_id="1" id="170"/>
+	</map>
+	<map>
+		<framework name="prob" out_port_id="0"/>
+		<IR name="prob" out_port_id="1" id="324"/>
+	</map>
+	<map>
+		<framework name="inception_4a/relu_1x1" out_port_id="inception_4a/1x1"/>
+		<IR name="inception_4a/relu_1x1" out_port_id="1" id="91"/>
+	</map>
+	<map>
+		<framework name="inception_4a/relu_pool_proj" out_port_id="inception_4a/pool_proj"/>
+		<IR name="inception_4a/relu_pool_proj" out_port_id="1" id="117"/>
+	</map>
+	<map>
+		<framework name="inception_5b/3x3" out_port_id="inception_5b/3x3"/>
+		<IR name="inception_5b/3x3" out_port_id="2" id="293"/>
+	</map>
+	<map>
+		<framework name="inception_3b/3x3_reduce" out_port_id="inception_3b/3x3_reduce"/>
+		<IR name="inception_3b/3x3_reduce" out_port_id="2" id="62"/>
+	</map>
+	<map>
+		<framework name="inception_4c/output" out_port_id="inception_4c/output"/>
+		<IR name="inception_4c/output" out_port_id="4" id="182"/>
+	</map>
+	<map>
+		<framework name="inception_4a/3x3" out_port_id="inception_4a/3x3"/>
+		<IR name="inception_4a/3x3" out_port_id="2" id="100"/>
+	</map>
+	<map>
+		<framework name="inception_5a/relu_3x3_reduce" out_port_id="inception_5a/3x3_reduce"/>
+		<IR name="inception_5a/relu_3x3_reduce" out_port_id="1" id="257"/>
+	</map>
+	<map>
+		<framework name="conv2/3x3" out_port_id="conv2/3x3"/>
+		<IR name="conv2/3x3" out_port_id="2" id="17"/>
+	</map>
+	<map>
+		<framework name="inception_4e/3x3_reduce" out_port_id="inception_4e/3x3_reduce"/>
+		<IR name="inception_4e/3x3_reduce" out_port_id="2" id="223"/>
+	</map>
+	<map>
+		<framework name="loss3/classifier" out_port_id="loss3/classifier"/>
+		<IR name="loss3/classifier" out_port_id="2" id="323"/>
+	</map>
+	<map>
+		<framework name="inception_5b/output" out_port_id="inception_5b/output"/>
+		<IR name="inception_5b/output" out_port_id="4" id="311"/>
+	</map>
+	<map>
+		<framework name="inception_4a/1x1" out_port_id="inception_4a/1x1"/>
+		<IR name="inception_4a/1x1" out_port_id="2" id="90"/>
+	</map>
+	<map>
+		<framework name="inception_4d/relu_5x5" out_port_id="inception_4d/5x5"/>
+		<IR name="inception_4d/relu_5x5" out_port_id="1" id="207"/>
+	</map>
+	<map>
+		<framework name="inception_4a/relu_3x3" out_port_id="inception_4a/3x3"/>
+		<IR name="inception_4a/relu_3x3" out_port_id="1" id="101"/>
+	</map>
+	<map>
+		<framework name="pool4/3x3_s2" out_port_id="pool4/3x3_s2"/>
+		<IR name="pool4/3x3_s2" out_port_id="1" id="247"/>
+	</map>
+	<map>
+		<framework name="inception_4e/pool" out_port_id="inception_4e/pool"/>
+		<IR name="inception_4e/pool" out_port_id="1" id="240"/>
+	</map>
+	<map>
+		<framework name="inception_4b/relu_5x5" out_port_id="inception_4b/5x5"/>
+		<IR name="inception_4b/relu_5x5" out_port_id="1" id="143"/>
+	</map>
+	<map>
+		<framework name="inception_5b/1x1" out_port_id="inception_5b/1x1"/>
+		<IR name="inception_5b/1x1" out_port_id="2" id="283"/>
+	</map>
+	<map>
+		<framework name="inception_4c/pool_proj" out_port_id="inception_4c/pool_proj"/>
+		<IR name="inception_4c/pool_proj" out_port_id="2" id="180"/>
+	</map>
+	<map>
+		<framework name="inception_3a/3x3" out_port_id="inception_3a/3x3"/>
+		<IR name="inception_3a/3x3" out_port_id="2" id="35"/>
+	</map>
+	<map>
+		<framework name="inception_4e/output" out_port_id="inception_4e/output"/>
+		<IR name="inception_4e/output" out_port_id="4" id="246"/>
+	</map>
+	<map>
+		<framework name="inception_4a/output" out_port_id="inception_4a/output"/>
+		<IR name="inception_4a/output" out_port_id="4" id="118"/>
+	</map>
+	<map>
+		<framework name="inception_3a/relu_5x5_reduce" out_port_id="inception_3a/5x5_reduce"/>
+		<IR name="inception_3a/relu_5x5_reduce" out_port_id="1" id="41"/>
+	</map>
+	<map>
+		<framework name="inception_4b/relu_5x5_reduce" out_port_id="inception_4b/5x5_reduce"/>
+		<IR name="inception_4b/relu_5x5_reduce" out_port_id="1" id="138"/>
+	</map>
+	<map>
+		<framework name="inception_4d/relu_pool_proj" out_port_id="inception_4d/pool_proj"/>
+		<IR name="inception_4d/relu_pool_proj" out_port_id="1" id="213"/>
+	</map>
+	<map>
+		<framework name="pool5/7x7_s1" out_port_id="pool5/7x7_s1"/>
+		<IR name="pool5/7x7_s1" out_port_id="1" id="312"/>
+	</map>
+	<map>
+		<framework name="inception_5a/5x5_reduce" out_port_id="inception_5a/5x5_reduce"/>
+		<IR name="inception_5a/5x5_reduce" out_port_id="2" id="266"/>
+	</map>
+	<map>
+		<framework name="inception_3b/1x1" out_port_id="inception_3b/1x1"/>
+		<IR name="inception_3b/1x1" out_port_id="2" id="57"/>
+	</map>
+	<map>
+		<framework name="inception_3b/5x5" out_port_id="inception_3b/5x5"/>
+		<IR name="inception_3b/5x5" out_port_id="2" id="77"/>
+	</map>
+	<map>
+		<framework name="inception_3a/pool" out_port_id="inception_3a/pool"/>
+		<IR name="inception_3a/pool" out_port_id="1" id="47"/>
+	</map>
+	<map>
+		<framework name="pool1/3x3_s2" out_port_id="pool1/3x3_s2"/>
+		<IR name="pool1/3x3_s2" out_port_id="1" id="6"/>
+	</map>
+	<map>
+		<framework name="conv2/relu_3x3" out_port_id="conv2/3x3"/>
+		<IR name="conv2/relu_3x3" out_port_id="1" id="18"/>
+	</map>
+	<map>
+		<framework name="inception_4e/5x5" out_port_id="inception_4e/5x5"/>
+		<IR name="inception_4e/5x5" out_port_id="2" id="238"/>
+	</map>
+	<map>
+		<framework name="inception_4b/relu_3x3" out_port_id="inception_4b/3x3"/>
+		<IR name="inception_4b/relu_3x3" out_port_id="1" id="133"/>
+	</map>
+	<map>
+		<framework name="inception_4c/relu_5x5" out_port_id="inception_4c/5x5"/>
+		<IR name="inception_4c/relu_5x5" out_port_id="1" id="175"/>
+	</map>
+	<map>
+		<framework name="inception_4c/pool" out_port_id="inception_4c/pool"/>
+		<IR name="inception_4c/pool" out_port_id="1" id="176"/>
+	</map>
+	<map>
+		<framework name="inception_4b/pool_proj" out_port_id="inception_4b/pool_proj"/>
+		<IR name="inception_4b/pool_proj" out_port_id="2" id="148"/>
+	</map>
+	<map>
+		<framework name="pool1/norm1" out_port_id="pool1/norm1"/>
+		<IR name="pool1/norm16516" out_port_id="2" id="8"/>
+	</map>
+	<map>
+		<framework name="inception_4a/relu_5x5_reduce" out_port_id="inception_4a/5x5_reduce"/>
+		<IR name="inception_4a/relu_5x5_reduce" out_port_id="1" id="106"/>
+	</map>
+	<map>
+		<framework name="inception_5a/relu_1x1" out_port_id="inception_5a/1x1"/>
+		<IR name="inception_5a/relu_1x1" out_port_id="1" id="252"/>
+	</map>
+	<map>
+		<framework name="inception_3b/relu_5x5" out_port_id="inception_3b/5x5"/>
+		<IR name="inception_3b/relu_5x5" out_port_id="1" id="78"/>
+	</map>
+	<map>
+		<framework name="inception_4e/relu_5x5_reduce" out_port_id="inception_4e/5x5_reduce"/>
+		<IR name="inception_4e/relu_5x5_reduce" out_port_id="1" id="234"/>
+	</map>
+	<map>
+		<framework name="inception_5b/relu_5x5" out_port_id="inception_5b/5x5"/>
+		<IR name="inception_5b/relu_5x5" out_port_id="1" id="304"/>
+	</map>
+	<map>
+		<framework name="inception_4d/pool_proj" out_port_id="inception_4d/pool_proj"/>
+		<IR name="inception_4d/pool_proj" out_port_id="2" id="212"/>
+	</map>
+	<map>
+		<framework name="inception_3b/output" out_port_id="inception_3b/output"/>
+		<IR name="inception_3b/output" out_port_id="4" id="85"/>
+	</map>
+	<map>
+		<framework name="inception_4e/relu_1x1" out_port_id="inception_4e/1x1"/>
+		<IR name="inception_4e/relu_1x1" out_port_id="1" id="219"/>
+	</map>
+	<map>
+		<framework name="inception_3a/output" out_port_id="inception_3a/output"/>
+		<IR name="inception_3a/output" out_port_id="4" id="53"/>
+	</map>
+	<map>
+		<framework name="inception_4b/pool" out_port_id="inception_4b/pool"/>
+		<IR name="inception_4b/pool" out_port_id="1" id="144"/>
+	</map>
+	<map>
+		<framework name="inception_5b/relu_pool_proj" out_port_id="inception_5b/pool_proj"/>
+		<IR name="inception_5b/relu_pool_proj" out_port_id="1" id="310"/>
+	</map>
+	<map>
+		<framework name="inception_5b/pool_proj" out_port_id="inception_5b/pool_proj"/>
+		<IR name="inception_5b/pool_proj" out_port_id="2" id="309"/>
+	</map>
+	<map>
+		<framework name="inception_3b/relu_3x3_reduce" out_port_id="inception_3b/3x3_reduce"/>
+		<IR name="inception_3b/relu_3x3_reduce" out_port_id="1" id="63"/>
+	</map>
+	<map>
+		<framework name="inception_4b/output" out_port_id="inception_4b/output"/>
+		<IR name="inception_4b/output" out_port_id="4" id="150"/>
+	</map>
+	<map>
+		<framework name="inception_3a/relu_5x5" out_port_id="inception_3a/5x5"/>
+		<IR name="inception_3a/relu_5x5" out_port_id="1" id="46"/>
+	</map>
+	<map>
+		<framework name="inception_5a/3x3" out_port_id="inception_5a/3x3"/>
+		<IR name="inception_5a/3x3" out_port_id="2" id="261"/>
+	</map>
+	<map>
+		<framework name="inception_5a/3x3_reduce" out_port_id="inception_5a/3x3_reduce"/>
+		<IR name="inception_5a/3x3_reduce" out_port_id="2" id="256"/>
+	</map>
+	<map>
+		<framework name="inception_4c/relu_3x3_reduce" out_port_id="inception_4c/3x3_reduce"/>
+		<IR name="inception_4c/relu_3x3_reduce" out_port_id="1" id="160"/>
+	</map>
+	<map>
+		<framework name="inception_3b/5x5_reduce" out_port_id="inception_3b/5x5_reduce"/>
+		<IR name="inception_3b/5x5_reduce" out_port_id="2" id="72"/>
+	</map>
+	<map>
+		<framework name="inception_3b/relu_1x1" out_port_id="inception_3b/1x1"/>
+		<IR name="inception_3b/relu_1x1" out_port_id="1" id="58"/>
+	</map>
+	<map>
+		<framework name="inception_4e/relu_pool_proj" out_port_id="inception_4e/pool_proj"/>
+		<IR name="inception_4e/relu_pool_proj" out_port_id="1" id="245"/>
+	</map>
+	<map>
+		<framework name="inception_4c/relu_3x3" out_port_id="inception_4c/3x3"/>
+		<IR name="inception_4c/relu_3x3" out_port_id="1" id="165"/>
+	</map>
+	<map>
+		<framework name="inception_5b/3x3_reduce" out_port_id="inception_5b/3x3_reduce"/>
+		<IR name="inception_5b/3x3_reduce" out_port_id="2" id="288"/>
+	</map>
+	<map>
+		<framework name="inception_3a/relu_1x1" out_port_id="inception_3a/1x1"/>
+		<IR name="inception_3a/relu_1x1" out_port_id="1" id="26"/>
+	</map>
+	<map>
+		<framework name="inception_4e/5x5_reduce" out_port_id="inception_4e/5x5_reduce"/>
+		<IR name="inception_4e/5x5_reduce" out_port_id="2" id="233"/>
+	</map>
+	<map>
+		<framework name="inception_4d/relu_3x3" out_port_id="inception_4d/3x3"/>
+		<IR name="inception_4d/relu_3x3" out_port_id="1" id="197"/>
+	</map>
+	<map>
+		<framework name="inception_4d/1x1" out_port_id="inception_4d/1x1"/>
+		<IR name="inception_4d/1x1" out_port_id="2" id="186"/>
+	</map>
+	<map>
+		<framework name="inception_4d/3x3" out_port_id="inception_4d/3x3"/>
+		<IR name="inception_4d/3x3" out_port_id="2" id="196"/>
+	</map>
+	<map>
+		<framework name="inception_4c/3x3_reduce" out_port_id="inception_4c/3x3_reduce"/>
+		<IR name="inception_4c/3x3_reduce" out_port_id="2" id="159"/>
+	</map>
+	<map>
+		<framework name="inception_4d/3x3_reduce" out_port_id="inception_4d/3x3_reduce"/>
+		<IR name="inception_4d/3x3_reduce" out_port_id="2" id="191"/>
+	</map>
+	<map>
+		<framework name="inception_3a/3x3_reduce" out_port_id="inception_3a/3x3_reduce"/>
+		<IR name="inception_3a/3x3_reduce" out_port_id="2" id="30"/>
+	</map>
+	<map>
+		<framework name="inception_4d/output" out_port_id="inception_4d/output"/>
+		<IR name="inception_4d/output" out_port_id="4" id="214"/>
+	</map>
+	<map>
+		<framework name="inception_4d/5x5" out_port_id="inception_4d/5x5"/>
+		<IR name="inception_4d/5x5" out_port_id="2" id="206"/>
+	</map>
+	<map>
+		<framework name="inception_5b/relu_1x1" out_port_id="inception_5b/1x1"/>
+		<IR name="inception_5b/relu_1x1" out_port_id="1" id="284"/>
+	</map>
+	<map>
+		<framework name="inception_4e/relu_3x3_reduce" out_port_id="inception_4e/3x3_reduce"/>
+		<IR name="inception_4e/relu_3x3_reduce" out_port_id="1" id="224"/>
+	</map>
+	<map>
+		<framework name="inception_4c/3x3" out_port_id="inception_4c/3x3"/>
+		<IR name="inception_4c/3x3" out_port_id="2" id="164"/>
+	</map>
+	<map>
+		<framework name="inception_3a/relu_3x3_reduce" out_port_id="inception_3a/3x3_reduce"/>
+		<IR name="inception_3a/relu_3x3_reduce" out_port_id="1" id="31"/>
+	</map>
+	<map>
+		<framework name="data" out_port_id="data"/>
+		<IR name="data" out_port_id="0" id="0"/>
+	</map>
+	<map>
+		<framework name="conv2/relu_3x3_reduce" out_port_id="conv2/3x3_reduce"/>
+		<IR name="conv2/relu_3x3_reduce" out_port_id="1" id="13"/>
+	</map>
+	<map>
+		<framework name="inception_5b/pool" out_port_id="inception_5b/pool"/>
+		<IR name="inception_5b/pool" out_port_id="1" id="305"/>
+	</map>
+	<map>
+		<framework name="inception_3a/relu_3x3" out_port_id="inception_3a/3x3"/>
+		<IR name="inception_3a/relu_3x3" out_port_id="1" id="36"/>
+	</map>
+</mapping>

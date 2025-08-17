@@ -1,0 +1,7 @@
+{
+	"always_on": "true",
+	"enable_display": "true",
+	"enable_auto_reboot": "false",
+	"enable_auto_wifi": "false",
+	"enable_qr_scanner": "false"
+}

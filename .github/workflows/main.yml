@@ -1,0 +1,63 @@
+name: Pull-requests workflow
+
+on: 
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  dev_build:
+    runs-on: [self-hosted, vstalert]
+    
+    env:
+      PR_SHA: ${{ github.event.pull_request.head.sha }}
+    
+    steps:
+      - name: Checkout PR commit hash
+        working-directory: /home/vst/VirtuSense/AlertWatch/AlertWatch
+        run: | 
+          set -e
+          echo "PR SHA is: $PR_SHA"  # Debugging step
+
+          # Ensure Git is in the correct directory
+          git rev-parse --is-inside-work-tree || { echo "Not a Git repo!"; exit 1; }
+
+          # Check if the repository is shallow
+          if [ -f "$(git rev-parse --git-dir)/shallow" ]; then
+            echo "Repository is shallow. Fetching full history..."
+            git fetch --prune --unshallow
+          else
+            echo "Repository is already fully cloned."
+            git fetch --prune
+          fi
+
+          # Ensure 'main' branch exists locally before switching
+          if ! git show-ref --verify --quiet refs/heads/main; then
+            echo "'main' branch is missing locally. Fetching it..."
+            git fetch github main:main
+          fi
+
+          # Checkout and update main branch
+          git checkout main
+          git pull github main --ff-only
+
+          # Get commit SHAs
+          BASE_SHA=$(git merge-base $PR_SHA main)
+          MAIN_SHA=$(git rev-parse main)
+          
+          echo "Pull request SHA: $PR_SHA"
+          echo "Base SHA: $BASE_SHA"
+          echo "Main HEAD SHA: $MAIN_SHA"
+          
+          # Checkout PR commit
+          git checkout $PR_SHA
+          
+      - name: Test regular build
+        working-directory: /home/vst/VirtuSense/AlertWatch/AlertWatch
+        run: |
+          set -e
+          cd build
+          cmake ../ -DVST_ALERT_NUC=true -DVST_ALERT_AMALGAMATION=false
+          make clean
+          make -j $(nproc)
+          echo "Regular build successfully completed"

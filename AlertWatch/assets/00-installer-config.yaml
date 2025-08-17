@@ -1,0 +1,22 @@
+network:
+  ethernets:
+    # Works on all Ethernet interfaces
+    # https://askubuntu.com/a/1274465
+    alleths:
+      match:
+        name: en*
+      dhcp4: true
+      optional: true
+    # NUC8
+    eno1:
+      dhcp4: true
+      optional: true
+    # Dev laptop
+    enp4s0:
+      dhcp4: true
+      optional: true
+    # NUC11
+    enp88s0:
+      dhcp4: true
+      optional: true
+  version: 2

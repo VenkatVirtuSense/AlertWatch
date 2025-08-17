@@ -1,0 +1,1 @@
+{"ConfigurationParams": {"DynamicIAgaincomp": "Disable", "FilterType": "MONITORING_TYPE1", "HREstimationLead": "combined", "MotionCompensation": "Disable", "Notch" : "Disable", "RR_type" : "RR_FUSED", "RespArtifactRemovalType" : "RESP_ARTIFACT_REMOVAL_DISABLE"}}

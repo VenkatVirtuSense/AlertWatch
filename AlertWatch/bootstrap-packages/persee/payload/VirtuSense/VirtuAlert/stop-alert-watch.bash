@@ -1,0 +1,1 @@
+installed-version/AlertWatch/stop-alert-watch.bash

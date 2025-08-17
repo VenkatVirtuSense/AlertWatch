@@ -1,0 +1,81 @@
+#!/usr/bin/env bash
+
+export PULSE_SINK=<output_sink_index>
+export PULSE_SINK=alsa_output.pci-0000_00_1f.3.hdmi-stereo
+export PULSE_SINK=alsa_output.usb-Jieli_Technology_UACDemoV1.0_4150333035313404-00.analog-stereo
+
+printenv PULSE_SINK
+
+chromium-browser https://www.youtube.com/watch?v=2ZrWHtvSog4
+
+
+
+
+
+
+pacmd list-sinks | grep -e name:
+pacmd set-default-sink alsa_output.pci-0000_00_1f.3.hdmi-stereo
+pacmd set-default-sink 0
+
+# --alsa-output-device
+# --audio-output-device
+chromium-browser --alsa-output-device=alsa_output.pci-0000_00_1f.3.hdmi-stereo
+chromium-browser --audio-output-device=alsa_output.pci-0000_00_1f.3.hdmi-stereo https://www.youtube.com/watch?v=2ZrWHtvSog4
+
+chromium --audio-output-device="alsa_output.pci-0000_00_1f.3.hdmi-stereo" https://www.youtube.com/watch?v=2ZrWHtvSog4
+
+chromium --audio-output-device="hdmi-stereo" https://www.youtube.com/watch?v=2ZrWHtvSog4
+
+pactl list short sinks   # -> float32le 2ch 48000Hz
+pactl move-sink-input <sink-input-id> <sink-id>
+pactl move-sink-input 52 0
+
+chromium-browser --audio-output-channels="output:alsa_output.pci-0000_00_1f.3.hdmi-stereo" https://www.youtube.com/watch?v=2ZrWHtvSog4
+chromium-browser --audio-output-channels=output:alsa_output.pci-0000_00_1f.3.hdmi-stereo https://www.youtube.com/watch?v=2ZrWHtvSog4
+chromium-browser --audio-output-channels="output:alsa_output.usb-Jieli_Technology_UACDemoV1.0_4150333035313404-00.analog-stereo" https://www.youtube.com/watch?v=2ZrWHtvSog4
+
+
+
+# after the video closed, should reset to NUC build-in audio 
+# pacmd set-default-sink 0
+
+# pacmd list-sinks
+# pacmd set-default-sink 0
+# pacmd set-default-sink 2
+# pacmd set-default-sink 10
+
+
+
+# /home/vst/snap/chromium/common/chromium/Default/Preferences
+
+# /data/VirtuSense/VirtuAlert/installed-version/AlertWatch/chromium-preferences-nuc.json
+# "audio": {
+# 	"audio-output-device": "alsa_output.pci-0000_00_1f.3.hdmi-stereo"
+#   }
+
+
+
+# // Switch to TV audio output TEST with youtube video
+# cout << "JACK Debug: video call start" << endl;
+
+# // TODO: find the correct sink to the TV
+# // pacmd list-sinks | grep -e 'index' -e 'device.product.name'
+# // string path = "~/VirtuSense/AlertWatch/AlertWatch/audio_output_sinks.txt";
+# // system("pacmd list-sinks | grep -e 'index' -e 'device.product.name' > ~/VirtuSense/AlertWatch/AlertWatch/audio_output_sinks.txt");
+
+# // int set_default_sink_result = system("pacmd set-default-sink 1");
+# // if (set_default_sink_result != 0) 
+# // {
+# // 	cerr << "set-default-sink_error: " << strerror(errno) << endl;
+# // }
+# // int open_test_video_result = system("chromium-browser --new-window https://www.youtube.com/watch?v=2ZrWHtvSog4");
+# // if (open_test_video_result != 0) 
+# // {
+# // 	cerr << "open-test-video_error: " << strerror(errno) << endl;
+# // }
+
+# // Switch to NUC audio output
+# cout << "JACK Debug: video call end" << endl;
+# // system("pacmd set-default-sink 0");
+
+

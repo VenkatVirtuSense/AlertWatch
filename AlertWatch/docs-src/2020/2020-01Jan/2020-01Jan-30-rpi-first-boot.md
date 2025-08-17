@@ -1,0 +1,61 @@
+# Files removed after first boot, need to be added to our image
+
+< ./etc/init.d/resize2fs_once
+< ./etc/rc3.d/S01resize2fs_once
+< ./etc/systemd/system/multi-user.target.wants/regenerate_ssh_host_keys.service
+
+# Files added after first boot, need to be scrubbed from our image
+
+> ./etc/ssh/ssh_host_rsa_key.pub
+> ./etc/ssh/ssh_host_ecdsa_key.pub
+> ./etc/ssh/ssh_host_rsa_key
+> ./etc/ssh/ssh_host_dsa_key.pub
+> ./etc/ssh/ssh_host_ecdsa_key
+> ./etc/ssh/ssh_host_ed25519_key.pub
+> ./etc/ssh/ssh_host_ed25519_key
+> ./etc/ssh/ssh_host_dsa_key
+> ./etc/group-
+> ./etc/shadow-
+> ./etc/passwd-
+> ./etc/gshadow-
+> ./etc/.fstab
+> ./home/pi/.gnupg/
+> ./home/pi/.gnupg/private-keys-v1.d/
+> ./tmp/.X11-unix/
+> ./tmp/.font-unix/
+> ./tmp/.XIM-unix/
+> ./tmp/systemd-private-9c8eda11103140bf9c569e44a427162a-systemd-timesyncd.service-2bTS1j/
+> ./tmp/systemd-private-9c8eda11103140bf9c569e44a427162a-systemd-timesyncd.service-2bTS1j/tmp/
+> ./tmp/.ICE-unix/
+> ./tmp/.Test-unix/
+> ./var/lib/dhcpcd5/duid
+> ./var/lib/dhcpcd5/secret
+> ./var/lib/systemd/coredump/
+> ./var/lib/systemd/rfkill/platform-fe300000.mmcnr:wlan
+> ./var/lib/systemd/rfkill/platform-soc:bluetooth
+> ./var/lib/systemd/timesync/
+> ./var/lib/systemd/timesync/clock
+> ./var/lib/systemd/timers/
+> ./var/lib/systemd/timers/stamp-apt-daily-upgrade.timer
+> ./var/lib/systemd/timers/stamp-apt-daily.timer
+> ./var/lib/systemd/timers/stamp-logrotate.timer
+> ./var/lib/systemd/timers/stamp-man-db.timer
+> ./var/lib/systemd/random-seed
+> ./var/lib/ntp/
+> ./var/lib/bluetooth/
+> ./var/lib/bluetooth/DC:A6:32:4F:53:53/
+> ./var/lib/bluetooth/DC:A6:32:4F:53:53/settings
+> ./var/lib/dbus/machine-id
+> ./var/lib/private/
+> ./var/swap
+> ./var/log/syslog
+> ./var/log/user.log
+> ./var/log/debug
+> ./var/log/auth.log
+> ./var/log/messages
+> ./var/log/private/
+> ./var/log/daemon.log
+> ./var/log/kern.log
+> ./var/cache/private/
+> ./var/tmp/systemd-private-9c8eda11103140bf9c569e44a427162a-systemd-timesyncd.service-IbmMVt/
+> ./var/tmp/systemd-private-9c8eda11103140bf9c569e44a427162a-systemd-timesyncd.service-IbmMVt/tmp/

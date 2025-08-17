@@ -1,0 +1,10 @@
+[Unit]
+Description=AlertWatch: The watchdog / sidecar process for VstAlert
+
+[Service]
+ExecStart=/home/vst/VirtuSense/VirtuAlert/installed-version/AlertWatch/AlertWatch
+Restart=always
+WorkingDirectory=/home/vst/VirtuSense/VirtuAlert
+
+[Install]
+WantedBy=graphical.target

@@ -1,0 +1,13 @@
+[Unit]
+Description=AlertWatchKiosk
+After=multi-unit.target
+
+[Service]
+ExecStart=bash -c 'cd "${HOME}/VirtuSense/AlertWatchKiosk"; "${HOME}/VirtuSense/AlertWatchKiosk/installed-version/AlertWatch/AlertWatch"'
+Restart=always
+RestartSec=5
+StartLimitBurst=5
+Type=simple
+
+[Install]
+WantedBy=default.target

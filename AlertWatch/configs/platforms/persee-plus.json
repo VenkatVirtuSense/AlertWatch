@@ -1,0 +1,12 @@
+{
+	"chromium_data_dir": "./VST_SD/chromium-video-conference",
+	"delta_log_path": "./VST_SD/alert_watch_logs",
+	"enable_fix_alsa": false,
+	
+	"sdcard_config_path": "./VST_SD",
+	"sdcard_data_path": "./VST_SD",
+	
+	"sensor_reset_caution": "0",
+	
+	"_": "_"
+}

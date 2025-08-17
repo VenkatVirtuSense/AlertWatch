@@ -1,0 +1,3 @@
+drivers = alsa
+[alsa]
+device = dmix_44

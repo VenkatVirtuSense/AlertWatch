@@ -1,0 +1,42 @@
+
+
+
+      .-------------------------.
+      | Load per-version config |
+      | (watchdog-config.json)  |
+      '-------------------------'
+                   |
+                   v                        No
+   .------------------------------.
+   | Per-version config is valid? |-----------------------.
+   '------------------------------'                       |
+                   |                                      |
+         Yes       |                                      |
+                   v                                      |
+  .---------------------------------.       No            |
+  | Per-version config is complete? |                     |
+  | (all fields filled)             |---------------------.
+  '---------------------------------'                     |
+                   |                                      |
+                   |                                      |
+         Yes       |                                      |
+                   |                                      |
+                   v                                      v
+   .------------------------------.          Print an error and exit.  
+   | Load per-sensor config       |          This build shouldn't be or
+   | (watchdog-config-local.json) |          have been released.       
+   '------------------------------'
+                   |
+                   |
+                   |
+                   |                          No
+                   v
+    .-----------------------------.
+    | Per-sensor config is valid? |-------------------------.
+    '-----------------------------'                         |
+                   |                                        |
+                   |                                        |
+          Yes      |                                        v
+                   |                         Print an error and exit.       
+                   v                         We can't run if the per-sensor 
+               Success!                      config is invalid.             

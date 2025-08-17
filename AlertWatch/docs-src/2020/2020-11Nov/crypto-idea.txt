@@ -1,0 +1,69 @@
+# Old update sig format
+
+{
+  "signatures": {
+    "006b5a9204de5117ddea730825fd0a49dd37ed64160de5f4a8e28eddb6bdae81": {
+      "sig_hex": "415cf7d7dc3cea6019328f683f4e3c7c84ddfc39681b01a3f458103e940a4d8c933ce8c3e4a7f35028efece1fc166847e60230a1ce2bff78358b7bf4842c9007"
+    }
+  },
+  "version": "2019-07Jul-19"
+}
+
+# Edit proposal (Added epoch time)
+
+{
+  "old_hash_alertwatch": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "old_hash_virtualert": "6deef9106dc5d174e93366d6ceb9676f65b9f8bc79010c4278b51814dc588779",
+  "sensor_nonce": "8uT02c1FcvjD0M13HPG4yA==",
+  "unix_epoch": 1606250023,
+  "config_alertwatch": "{}",
+  "config_virtualert": "<settings>\r\n<bogus>true</bogus>\r\n</settings>",
+  "restart_virtualert": false
+}
+
+# New cert format
+
+{
+  "not_before": 1606246777,
+  "not_after": 1606246800,
+  "public_key": "006b5a9204de5117ddea730825fd0a49dd37ed64160de5f4a8e28eddb6bdae81",
+  "display_name": "CD32 Trish's dev NUC",
+  "permissions": {
+    "cloud_config": true
+  },
+  version: "2020-11Nov-24"
+}
+
+# New cloud config SEP (Signed Edit Proposal) format
+# Edit proposal is base64 of the old edit proposal format
+# Signatures are the same as before, but those public keys are not checked
+# against our keyring directly.
+# We use the certificate chain to validate the signature(s)
+
+{
+  "edit_proposal_b64": "abcdef0123049384...",
+  "signatures": [
+    {
+      "public_key": "006b5a9204de5117ddea730825fd0a49dd37ed64160de5f4a8e28eddb6bdae81",
+      "sig_hex": "415cf7d7dc3cea6019328f683f4e3c7c84ddfc39681b01a3f458103e940a4d8c933ce8c3e4a7f35028efece1fc166847e60230a1ce2bff78358b7bf4842c9007"
+    }
+  ],
+  "certificates": [
+    {
+      "cert_b64": 
+"ewogICJub3RfYmVmb3JlIjogMTYwNjI0Njc3NywKICAibm90X2FmdGVyIjogMTYwNjI0NjgwMCwK
+ICAicHVibGljX2tleSI6ICIwMDZiNWE5MjA0ZGU1MTE3ZGRlYTczMDgyNWZkMGE0OWRkMzdlZDY0
+MTYwZGU1ZjRhOGUyOGVkZGI2YmRhZTgxIiwKICAiZGlzcGxheV9uYW1lIjogIkNEMzIgVHJpc2gn
+cyBkZXYgTlVDIiwKICAicGVybXMiOiB7CiAgICAiY2xvdWRfY29uZmlnIjogdHJ1ZQogIH0KfQo=",
+      "signatures": [
+        {
+          "public_key": "abcdef123",
+          "sig_hex": "abcdef0123049384"
+        }
+      ]
+    }
+  ],
+  
+  "version": "2020-11Nov-24"
+}
+

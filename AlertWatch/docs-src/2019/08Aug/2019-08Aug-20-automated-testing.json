@@ -1,0 +1,33 @@
+{
+	"tests": [
+		{
+			"comment": "",
+			"inputs": {
+				"alert_package": {
+					"sha256": "a0248ef15448ec2b9f20d847ba2ccf78d7bd8b1a59280ebe99f512fd9b099e5f",
+					"name": "VirtuAlert-v20.0.0.tar.gz"
+				},
+				"oni_input": {
+					"sha256": "8794639436c032dcf7a8c210b0aaef9724a0c357235bc541a104c8c401349ca2",
+					"name": "2019-08-20_sleeping_during_work_hours.oni"
+				},
+				"numpad_input": {
+					"sha256": "026f12a56fbd31e9695df0a8fa53b1f7c4e69085b8e39b892e1ab36f479a6b0c",
+					"name": "2019-08-20_pressing_resume_for_eight_hours.csv"
+				},
+				"dynamic_settings": {
+					"sha256": "323a4f1936802d65ed46aa15506ec85de17ce363a5adfa3b49438fdc2b369f29",
+					"name": "2019-01-01_regular.xml"
+				},
+				"alert_settings_local": {
+					"sha256": "1429cf6d46f0249bfaca800e386304e0bab07b77cb99705786990783bffa32c5",
+					"name": "2019-07-01_different_bed_size.xml"
+				}
+			},
+			"outputs": {
+				"expected_curl_log": "1e6350026576c494f54d1977d99223790320ce30c9e8d317c373da2509be11f7",
+				"expected_timing_log": "3993be658b58014b51996e7c573ec0294f53abf3d9b35f38a8aa94a1b1ebf0c5"
+			}
+		},
+	]
+}

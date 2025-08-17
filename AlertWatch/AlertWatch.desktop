@@ -1,0 +1,11 @@
+[Desktop Entry]
+Encoding=UTF-8
+Version=0.9.4
+Type=Application
+Name=VirtuAlert Watchdog
+Comment=
+Exec=bash -c "exec $HOME/VirtuSense/VirtuAlert/installed-version/AlertWatch/bootup-minus-one.bash"
+StartupNotify=false
+Terminal=false
+Hidden=false
+

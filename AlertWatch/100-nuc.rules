@@ -1,0 +1,53 @@
+# FLIRC IR receiver
+SUBSYSTEM=="input", SUBSYSTEMS=="input", ATTRS{name}=="flirc.tv flirc Keyboard", SYMLINK+="ir_remote", OWNER="vst"
+
+# Flirc Devices
+
+# Bootloader
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="20a0", ATTR{idProduct}=="0000", MODE="0666"
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="20a0", ATTR{idProduct}=="0002", MODE="0666"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="20a0", ATTRS{idProduct}=="0005", MODE="0666"
+
+# Flirc Application
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="20a0", ATTR{idProduct}=="0001", MODE="0666"
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="20a0", ATTR{idProduct}=="0004", MODE="0666"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="20a0", ATTRS{idProduct}=="0006", MODE="0666"
+
+# NUC8 / NUC10 internal IR receiver
+SUBSYSTEM=="input", ATTRS{name}=="ITE8708 CIR transceiver", SYMLINK+="ir_nuc", OWNER="vst"
+
+# Embrava RGB light
+SUBSYSTEM=="usb", ATTRS{idVendor}=="2c0d", SYMLINK+="embrava_light", MODE="0666"
+
+# Orbbec Astra
+SUBSYSTEM=="usb", ATTRS{idVendor}=="2bc5", ATTRS{idProduct}=="0403", OWNER:="1000", MODE:="0600"
+SUBSYSTEM=="usb", ATTRS{idVendor}=="2bc5", ATTRS{idProduct}=="050f", OWNER:="1000", MODE:="0600"
+SUBSYSTEM=="usb", ATTRS{idVendor}=="2bc5", ATTRS{idProduct}=="060f", OWNER:="1000", MODE:="0600"
+
+# VIRC / VSTD
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="2e8a", ATTRS{idProduct}=="000a", SYMLINK+="vst_virc", OWNER="vst"
+
+# Serial port for controlling TVs
+SUBSYSTEM=="tty", ATTRS{idVendor}=="067b", ATTRS{idProduct}=="2303", SYMLINK+="vst_serial_port", MODE="0666", GROUP="plugdev"
+
+# Serial port for controlling TVs - RS232
+SUBSYSTEM=="tty", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", SYMLINK+="vst_serial_port", MODE="0666", GROUP="plugdev"
+
+# Serial port for ptz camera
+SUBSYSTEM=="tty", ATTRS{idVendor}=="067b", ATTRS{idProduct}=="23a3", SYMLINK+="vst_ptz_camera", MODE="0666", GROUP="plugdev"
+
+# Serial port to control hardware watchdog (external)
+SUBSYSTEM=="tty", ATTRS{idVendor}=="2e8a", ATTRS{idProduct}=="acde", SYMLINK+="vst-watchdog" MODE="660", GROUP="plugdev"
+
+# Serial port to control hardware watchdog (internal)
+SUBSYSTEM=="tty", ATTRS{idVendor}=="2e8a", ATTRS{idProduct}=="ace0", SYMLINK+="vst-watchdog" MODE="660", GROUP="plugdev"
+
+# Serial port to control display
+SUBSYSTEM=="tty", ATTRS{idVendor}=="303a", ATTRS{idProduct}=="1001", SYMLINK+="vst-display" MODE="660", GROUP="plugdev"
+
+# Disable auto suspension of usb Devices
+ACTION=="add", SUBSYSTEM=="usb", TEST=="power/control", ATTR{power/control}="on", TEST=="power/autosuspend", ATTR{power/autosuspend}="-1"
+
+# Rules for Femto
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="2bc5", ATTRS{idProduct}=="0669", MODE:="0666",  OWNER:="root", GROUP:="video", SYMLINK+="Femto-mega"
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="2bc5", ATTRS{idProduct}=="066b", MODE:="0666",  OWNER:="root", GROUP:="video", SYMLINK+="Femto Bolt"

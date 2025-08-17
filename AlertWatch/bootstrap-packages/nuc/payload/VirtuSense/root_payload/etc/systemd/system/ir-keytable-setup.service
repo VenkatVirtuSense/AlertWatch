@@ -1,0 +1,10 @@
+[Unit]
+Description=Set IR Protocol
+After=network.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/ir-keytable -p nec
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,7 @@
+[Unit]
+Description=AlertWatch: The watchdog / sidecar process for VstAlert
+
+[Service]
+Environment="LD_LIBRARY_PATH=/home/ubuntu/VirtuSense/VirtuAlert/installed-version/Alert"
+ExecStart=/home/ubuntu/VirtuSense/VirtuAlert/installed-version/AlertWatch/AlertWatch
+WorkingDirectory=/home/ubuntu/VirtuSense/VirtuAlert

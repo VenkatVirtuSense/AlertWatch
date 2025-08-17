@@ -1,0 +1,26 @@
+state.Sensor {
+	control.1 {
+		iface MIXER
+		name 'Mic Capture Switch'
+		value.0 true
+		value.1 true
+	}
+	control.2 {
+		iface MIXER
+		name 'Mic Capture Switch'
+		index 1
+		value true
+	}
+	control.3 {
+		iface MIXER
+		name 'Mic Capture Volume'
+		value.0 120
+		value.1 120
+	}
+	control.4 {
+		iface MIXER
+		name 'Mic Capture Volume'
+		index 1
+		value 120
+	}
+}

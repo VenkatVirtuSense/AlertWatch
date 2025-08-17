@@ -1,0 +1,20 @@
+{
+	"edit_proposal_b64": "eyJjb25maWdzIjp7InZpcnR1X2FsZXJ0Ijp7fX0sInJlc3RhcnRfdmlydHVhbGVydCI6ZmFsc2UsInZlcnNpb24iOiJtZWZfSFc3R1JESE1fMjAyMF8xMkRlY18wMiIsInBhcmVudF9zZXBfaGFzaCI6ImM2NzJiOGQxZWY1NmVkMjhhYjg3YzM2MjJjNTExNDA2OWJkZDNhZDdiOGY5NzM3NDk4ZDBjMDFlY2VmMDk2N2EiLCJtYWNoaW5lX2lkIjoiYjc3ZGNjMTg5NTBlNDZjY2IxN2M1YTljMDg0N2RhMTMifQ==",
+	"signatures":[],
+	"certificates":[],
+	"version":"2020-11Nov-24"
+}
+
+{
+  "configs": {
+    "virtu_alert": {
+      "AudioPlayerSettings": {
+        "audioFileName_alert": "ogg/alert.ogg"
+      }
+    }
+  },
+  "restart_virtualert": false,
+  "version": "mef_HW7GRDHM_2020_12Dec_02",
+  "parent_sep_hash": "17e9eaeaed907ca058805e69302cadfe1cb9e007f6318f7f4f408821d263830b",
+  "machine_id": "b77dcc18950e46ccb17c5a9c0847da13"
+}

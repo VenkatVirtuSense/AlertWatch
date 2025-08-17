@@ -1,0 +1,14 @@
+# https://www.alsa-project.org/alsa-doc/alsa-lib/pcm_plugins.html#pcm_plugins_dmix
+
+pcm.dmix_44 {
+    type dmix
+    ipc_key 783147  # any unique value
+    ipc_key_add_uid true
+    slave {
+        pcm "hw:0"
+        format S32_LE
+        
+        # Chromium requires 48 KHz even though the video calls are 44.1... Whatever.
+        rate 48000
+    }
+}

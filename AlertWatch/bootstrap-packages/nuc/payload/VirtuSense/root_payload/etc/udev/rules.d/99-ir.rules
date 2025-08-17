@@ -1,0 +1,2 @@
+# NUC8 / NUC10 internal IR receiver
+SUBSYSTEM=="input", ATTRS{name}=="ITE8708 CIR transceiver", SYMLINK+="ir_nuc", OWNER="vst"

@@ -1,0 +1,121 @@
+# 2019 05May 29
+# Proposed new heartbeat and heartbeat reply format
+
+# Automatic updates for VstAlert
+
+Since we expect to have hundreds of Alert sensors deployed at client sites within the year,
+automatically installing updates is becoming important for us.
+
+I (Troy) am working on an automatic updater integrated into AlertWatch. 
+I have been testing it with a mock endpoint on my laptop that can command
+AlertWatch to install updates and report what version of VirtuAlert and AlertWatch is installed.
+This document explains the changes to the heartbeat format that could be made to support
+automatic updates.
+
+## Overall update architecture
+
+At a high level, I want AlertWatch to be as simple as possible.
+In this proposed design, the cloud tells AlertWatch what version should be installed,
+and then AlertWatch tries to install that version.
+
+There is a rule that AlertWatch will not initiate a download while the on/off command
+is "on". This is because the CPU and network resources needed to perform the update
+could interfere with VirtuAlert's monitoring. In the future it may be possible to 
+relax this rule.
+
+I am setting up a password-protected static web server, "The download server",
+which hosts the files needed to perform updates. 
+The files stored here are similar to MSI installers, they are generated from the
+compiled executables and have no patient data or sensor-specific data. The download
+server's job is to be like a CD-ROM: Hosting read-only content that is identical for
+all sensors.
+
+By hosting the download server separately, we can have
+more control over creating testing environments, rolling out delta updates, etc.
+
+For now, the notifications endpoint only needs to tell AlertWatch what
+version to install, e.g. "v11.0.0", and AlertWatch will install it from the download server.
+In the future it might be useful to integrate the download server into the main cloud.
+
+Since AlertWatch is already sending the heartbeat messages to the notifications endpoint
+every 2 seconds, AlertWatch won't have any concept like notifying the nurses
+when an update is ready or waiting until a specific time to start an update. If the
+notifications endpoint says to stop VirtuAlert and run an update, then AlertWatch does it.
+Any kind of notifications or scheduling can be done by the cloud or manually by
+the support team.
+
+## Update story
+
+1. A support team member tells the nurses that an update is ready for their sensors.
+2. The nurses pick out some sensors to update.
+3. When those sensors are not being used, the nurses discharge the patients from 
+the cloud. The cloud sends an "off" signal, and AlertWatch stops VirtuAlert.
+4. The support team member uses the admin cloud interface to tell the sensors to update.
+5. Each sensor contacts the download server. They download, verify, and unpack the new
+version. When the new version is ready, AlertWatch stops itself and starts the new version.
+6. When the support team member sees on the cloud that the sensors are running the new version,
+they tell the nurses to re-admit the patients. When the patients are re-admitted,
+the cloud sends AlertWatch an "on" signal and AlertWatch launchs VirtuAlert.
+7. The nurses verify that the updated sensors are working properly.
+
+# New parameters for heartbeat and heartbeat reply
+
+This will add 2 new parameters to the heartbeat:
+
+1. Installed or "Actual" VirtuAlert version - This is the version of VirtuAlert and
+AlertWatch that is currently running on the sensor. VirtuAlert and AlertWatch are 
+currently deployed together and there is only one version number to cover both of them.
+The automatic updater is part of AlertWatch and also shares this version number.
+
+2. Update status - If the cloud wants AlertWatch to update the installed version,
+this parameter could be used to indicate errors. If no update is needed, the parameter
+is not sent.
+
+I put these directly in the JSON, in the "Params" table.
+
+1 new parameter is added to the heartbeat reply:
+
+Expected VirtuAlert version - This is the version of VirtuAlert that the cloud wants
+AlertWatch to have installed. If this parameter is missing, blank, or already matches the
+installed version, then AlertWatch will not initiate an update. If no update is needed,
+it is safe to not send this parameter.
+
+## Examples:
+
+### New heartbeat
+
+{
+	"Action": "heartbeat",
+	"Params": {
+		"xmlstring":"PGhlYXJ0YmVhdCBzZXJpYWxOdW1iZXI9IjAwMDAwMDIxIiB0aW1lPSIyMDE5LTA1LTI5IDExOjUxOjI3IiBjbGllbnRfdGltZT0iMCIgZnJhbWVzPSIwIiAvPgo=",
+		"actual_alert_version": "v9.3.1a",
+		"update_status": "error",
+	}
+}
+
+xmlstring:
+
+<heartbeat 
+	serialNumber="00000021"
+	time="2019-05-29 11:51:27" 
+	client_time="0" 
+	frames="0"
+/>
+
+
+<heartbeat serialNumber="00000021" time="2019-05-29 11:51:27" client_time="0" frames="0" />
+
+### New heartbeat reply
+
+{
+	"Command": "off",
+	"Risk": "low",
+	"Violent_Type": "non_violent",
+	"Expected_Alert_Version": "v9.3.1a"
+}
+
+# Action needed from offshore team:
+
+1. Tell me whether the design makes sense
+2. Suggest how the cloud web pages will change
+

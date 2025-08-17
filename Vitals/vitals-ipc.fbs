@@ -1,0 +1,50 @@
+namespace VirtuSense.AlertWatch;
+
+table HeartbeatRequest {
+	connected_patches: [string];
+	scan_results: [string];
+}
+
+table HeartbeatResponse {
+	biosensors: [string];
+}
+
+enum BatteryLevel:ubyte {
+	Low = 1,
+	Good
+}
+
+table DataRequest {
+	request_id: string;
+	patch_id: string;
+	timestamp: uint64;
+	
+	any_leads_off: bool;
+	battery_level: BatteryLevel = Good;
+	heart_rate: float32;
+	temperature: float32;
+	respiratory_rate: float32;
+	spo2: float32;
+}
+
+table RequestAck {
+	request_id: string;
+}
+
+union IpcDownstreamUnion {
+	HeartbeatResponse,
+	RequestAck,
+}
+
+union IpcUpstreamUnion {
+	HeartbeatRequest,
+	DataRequest
+}
+
+table IpcDownstreamMessage {
+	data: IpcDownstreamUnion;
+}
+
+table IpcUpstreamMessage {
+	data: IpcUpstreamUnion;
+}

@@ -1,0 +1,179 @@
+{
+  "SensorCalibration": {
+    "TempCalib": [
+      33882112,
+      67502080,
+      0,
+      16844807,
+      16843009,
+      134742273
+    ],
+    "AccelCalib": [
+      0,
+      1030,
+      0,
+      0
+    ],
+    "IAGainHi": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "Resp1Ohm": [
+      0,
+      0
+    ],
+    "SpO2Calib": [
+      0,
+      0
+    ],
+    "IAGainLo": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "IAConvLo1mv": [
+      75,
+      75,
+      75,
+      75,
+      0,
+      0,
+      0,
+      0
+    ],
+    "IAConvHi1mv": [
+      185,
+      185,
+      185,
+      185,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "PatchInfo": {
+    "PartNumber": "70000000014A",
+    "PatchIP": "192.168.43.104",
+    "MacId": [
+      172,
+      100,
+      221,
+      208,
+      107,
+      11
+    ],
+    "PatchId": "ABZXD",
+    "SerialNum": [
+      48,
+      48,
+      87,
+      82,
+      51,
+      0
+    ]
+  },
+  "Capability": {
+    "MaxLatency": [
+      1000,
+      400
+    ],
+    "AccelInfo": [
+      0,
+      0
+    ],
+    "RespirationConfig": 0,
+    "ClockDiv": 1,
+    "ECGWiring": [
+      3085,
+      3853,
+      4112,
+      4112,
+      4112,
+      4112,
+      4112,
+      4112
+    ],
+    "TempSupported": [
+      0,
+      0
+    ],
+    "PatchStatus": 43,
+    "StorageSize": 251,
+    "TotalAvailSequence": 24124,
+    "SyncMode": 1,
+    "StartTime": 1596572978,
+    "ECGChSps": [
+      32,
+      32,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "DestIP": 1714137280,
+    "RangeEndSequenceNumber": 0,
+    "FeatureConfig": 1,
+    "RequestBufferLen": 256,
+    "MaxPatchLife": 4320,
+    "ECGSupportedCh": 3,
+    "NetworkPorts": [
+      49191,
+      49195
+    ],
+    "PSConfig": 0
+  },
+  "ConfigurePatch": {
+    "AccelInfo": [
+      0,
+      0
+    ],
+    "RespirationConfig": 0,
+    "ClockDiv": 0,
+    "MaxLatency": [
+      1000,
+      400
+    ],
+    "ECGSupportedCh": 3,
+    "SyncMode": 0,
+    "PatchLife": 1440,
+    "ECGChSps": [
+      32,
+      32,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "FeatureConfig": 0,
+    "TempSupported": [
+      0,
+      0
+    ],
+    "NetworkPorts": [
+      49191,
+      49195
+    ],
+    "PSConfig": 1
+  },
+  "VersionInfo": {
+    "FWVersion": 196868,
+    "Hash": 45055151,
+    "ProjVersion": 196868
+  }
+}
